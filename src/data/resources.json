@@ -3628,6 +3628,29 @@
     "logoBg": "light"
   },
   {
+    "id": 156,
+    "name": "LobbyClip",
+    "url": "https://www.lobbyclip.com/",
+    "description": "Create 1–15-second AI hotel-lobby duo videos from two photos of friends, couples or pets, exported as 480p/720p MP4. One-time credit packs start at US$4.99 with no subscription. A once-per-Google-account 3-second 480p trial is available during stated Beijing-time hours, subject to capacity. The separate free browser-local branded two-photo PNG layout is not AI video. AI generation uses third-party cloud processing.",
+    "category": "AI",
+    "subCategory": "Generative",
+    "pricing": "Paid",
+    "featured": false,
+    "opensource": false,
+    "tags": [
+      "photo-to-video",
+      "duo-video",
+      "photo-animation"
+    ],
+    "count": null,
+    "tier": null,
+    "thumbnail": null,
+    "screenshot": null,
+    "gravityScore": 1,
+    "gravityRationale": "Unranked proposal; curator review requested"
+  },
+
+  {
     "name": "Everything Universe",
     "url": "https://everythinguniver.se/",
     "description": "Everything Universe focuses on 3D animation and automated rigging, providing tools and services to turn static designs and characters into fully rigged, animated assets, and showcasing work that lives at the intersection of technical pipelines and expressive motion design.\n\nYou might draw on it when exploring how your visual language or mascots could live in 3D and motion—informing how you design characters and system motifs that can later be rigged for onboarding animations, hero videos, or social content without hand-animating everything from scratch.",
