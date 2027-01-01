@@ -3649,5 +3649,29 @@
     "gravityScore": 7.2,
     "gravityRationale": "3D animation and automated rigging tools",
     "id": 155
+  },
+  {
+    "name": "DESIGN:OS Studio",
+    "url": "https://github.com/jangtrinh/design-os-studio",
+    "description": "DESIGN:OS Studio is a free native interface design tool built in Rust. It opens and saves .fig files and provides an MCP server so coding agents can work on the open file. Nothing is sold. Source-available under PolyForm Shield 1.0.0.",
+    "category": "Tools",
+    "subCategory": "Design",
+    "pricing": "Free",
+    "featured": false,
+    "opensource": false,
+    "tags": [
+      "design",
+      "ui",
+      "prototyping",
+      "mcp",
+      ".fig"
+    ],
+    "count": null,
+    "tier": 2,
+    "thumbnail": null,
+    "screenshot": null,
+    "gravityScore": 6.5,
+    "gravityRationale": "Native interface design tool with coding agent support",
+    "id": 156
   }
 ]
